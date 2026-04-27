@@ -1,0 +1,99 @@
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+.map__container {
+  width: 100%;
+  height: 100%;
+}
+
+.map__attribution {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: rgba(32, 28, 43, 0.6);
+  text-align: right;
+}
+
+.map__error {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.85rem;
+  background: rgba(255, 107, 107, 0.1);
+  color: #b00020;
+  font-size: 0.85rem;
+}
+
+.map__popup {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 220px;
+}
+
+.map__popup p {
+  margin: 0;
+  color: #5a5779;
+}
+
+.map__popup button {
+  background: transparent;
+  border: none;
+  color: #5a48f5;
+  font-weight: 600;
+  padding: 0;
+  cursor: pointer;
+}
+
+.map__popup--google {
+  gap: 0.35rem;
+}
+
+.map__popup--google button {
+  color: #ff6b6b;
+}
+
+.map__popup-rating {
+  font-size: 0.8rem;
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.map__popup-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.map__popup-amenities span {
+  font-size: 0.75rem;
+  background: rgba(90, 72, 245, 0.12);
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+}
+
+/* Animações para marcadores rainbow */
+@keyframes rainbow-rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes rainbow-pulse {
+  0%, 100% { 
+    transform: scale(1) rotate(0deg); 
+    filter: brightness(1) drop-shadow(0 0 10px rgba(255, 255, 255, 0.8));
+  }
+  50% { 
+    transform: scale(1.1) rotate(180deg); 
+    filter: brightness(1.2) drop-shadow(0 0 20px rgba(255, 255, 255, 1));
+  }
+}
+
+.rainbow-border-marker {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rainbow-border-marker:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}

@@ -1,0 +1,65 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.page__suptitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8a86c6;
+}
+
+.page__title {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #2a2453;
+}
+
+.page__subtitle {
+  margin: 0;
+  color: #69648e;
+}
+
+.card {
+  border-radius: 1.5rem;
+  background: radial-gradient(circle at 20% 20%, #5a48f5 0%, #8266fe 60%, #b06ef5 100%);
+  color: #fff;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 25px 60px rgba(82, 60, 201, 0.35);
+}
+
+.card button {
+  align-self: flex-start;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-weight: 600;
+}
+
+.hero-card {
+  gap: 1rem;
+}
+
+.hero-card h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.hero-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+}

@@ -1,0 +1,187 @@
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.profile-page__header {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.profile-page__avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 20% 20%, #ffb7d5 0%, #8064ff 80%);
+  display: grid;
+  place-items: center;
+  font-size: 2.2rem;
+  color: #fff;
+  overflow: hidden;
+  box-shadow: 0 18px 38px rgba(87, 66, 202, 0.35);
+}
+
+.profile-page__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-page__headline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.profile-page__pronome {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.3rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(124, 108, 255, 0.12);
+  color: #5a48f5;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.profile-page__alert {
+  position: relative;
+  border-radius: 1.2rem;
+  padding: 1rem 3rem 1rem 1.2rem;
+  background: linear-gradient(135deg, rgba(90, 72, 245, 0.12) 0%, rgba(255, 183, 213, 0.18) 100%);
+  color: #433a7a;
+  font-weight: 500;
+  box-shadow: 0 16px 35px rgba(86, 66, 199, 0.15);
+}
+
+.profile-page__alert button {
+  position: absolute;
+  top: 50%;
+  right: 1.1rem;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(67, 58, 122, 0.1);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #433a7a;
+  cursor: pointer;
+}
+
+.profile-page__card {
+  background: #ffffff;
+  border-radius: 1.6rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(70, 51, 168, 0.12);
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-page__card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-page__card header h2 {
+  margin: 0;
+  color: #2a2453;
+}
+
+.profile-page__card header span {
+  font-size: 0.75rem;
+  color: #7d78b4;
+}
+
+.profile-page__card ul {
+  margin: 0;
+  padding-left: 1rem;
+  display: grid;
+  gap: 0.45rem;
+  color: #574f8c;
+}
+
+.profile-page__card--highlight {
+  background: linear-gradient(150deg, #5a48f5 0%, #8366ff 50%, #c374ff 100%);
+  color: #fff;
+  box-shadow: 0 25px 55px rgba(78, 52, 204, 0.32);
+}
+
+.profile-page__card--highlight h2 {
+  color: inherit;
+}
+
+.profile-page__card--highlight p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.profile-page__card--highlight .btn-secondary {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.36);
+}
+
+.profile-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.profile-page__benefits {
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-page__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #5b5687;
+  font-weight: 500;
+}
+
+.profile-page__benefits span {
+  font-size: 1.2rem;
+}
+
+.profile-page__card--account ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.profile-page__card--account li {
+  display: flex;
+  gap: 0.35rem;
+  color: #4f4686;
+}
+
+.profile-page__card--account strong {
+  color: #312a63;
+}
+
+@media (max-width: 480px) {
+  .profile-page__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profile-page__avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 2rem;
+  }
+
+  .profile-page__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

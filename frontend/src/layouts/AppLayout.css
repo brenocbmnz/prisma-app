@@ -1,0 +1,28 @@
+.app-shell {
+  min-height: 100dvh;
+  background: linear-gradient(180deg, #f8f7ff 0%, #ffffff 45%, #f9fcff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 1.25rem 0;
+  overflow-x: hidden;
+}
+
+.app-shell__content {
+  width: min(430px, 100%);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 5.5rem;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    padding-top: 2rem;
+  }
+
+  .app-shell__content {
+    margin-bottom: 6.5rem;
+  }
+}

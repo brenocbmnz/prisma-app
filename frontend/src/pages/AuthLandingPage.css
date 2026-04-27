@@ -1,0 +1,108 @@
+.auth-landing {
+  min-height: 100dvh;
+  background: radial-gradient(circle at top, rgba(255, 248, 246, 0.55) 0%, rgba(244, 241, 255, 0.35) 45%, rgba(255, 255, 255, 0) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 1.5rem 2.75rem;
+  text-align: center;
+  color: #2a2453;
+}
+
+.auth-landing__illustration {
+  width: min(320px, 100%);
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.auth-landing__illustration img {
+  width: 100%;
+  display: block;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 25px 60px rgba(84, 58, 205, 0.18));
+}
+
+.auth-landing__content {
+  width: min(340px, 100%);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.auth-landing__branding {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #5a48f5;
+}
+
+.auth-landing__badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(90, 72, 245, 0.12);
+}
+
+.auth-landing__title {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.auth-landing__subtitle {
+  margin: 0;
+  color: #6f6c8e;
+  line-height: 1.6;
+}
+
+.auth-landing__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.auth-landing__primary {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem;
+  font-weight: 600;
+  background: #68a984;
+  color: #ffffff;
+  box-shadow: 0 18px 45px rgba(70, 168, 125, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.auth-landing__primary:hover {
+  transform: translateY(-1px);
+}
+
+.auth-landing__secondary {
+  background: none;
+  border: none;
+  color: #5b5881;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .auth-landing {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    padding: 3rem 6vw;
+    gap: 4rem;
+  }
+
+  .auth-landing__content {
+    width: min(420px, 100%);
+  }
+
+  .auth-landing__illustration {
+    width: min(360px, 40%);
+  }
+}

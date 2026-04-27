@@ -1,0 +1,160 @@
+.page__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chip-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chip {
+  border: none;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  background: #f2f0ff;
+  color: #7f7ab8;
+  font-weight: 600;
+}
+
+.chip--active {
+  background: #5a48f5;
+  color: #fff;
+}
+
+.locais-page {
+  gap: 2rem;
+}
+
+.grid-cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid-card {
+  border-radius: 1.5rem;
+  padding: 1.4rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f2f4ff 100%);
+  display: grid;
+  gap: 0.6rem;
+  color: #2a2453;
+  box-shadow: 0 16px 40px rgba(87, 70, 194, 0.12);
+}
+
+.grid-card--tall {
+  background: linear-gradient(180deg, #ffd6c8 0%, #fec6ef 100%);
+  color: #422f3e;
+  min-height: 180px;
+}
+
+.grid-card__tag {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.grid-card button {
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.68);
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  color: inherit;
+  justify-self: flex-start;
+}
+
+.locais-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.place-card {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 1.2rem 1.4rem;
+  display: grid;
+  gap: 0.75rem;
+  box-shadow: 0 18px 45px rgba(88, 74, 193, 0.12);
+}
+
+.place-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.place-card__categoria {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: #8a86c6;
+}
+
+.place-card__header h3 {
+  margin: 0.3rem 0 0;
+  font-size: 1.1rem;
+  color: #2a2453;
+}
+
+.place-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 195, 113, 0.28);
+  color: #f08a24;
+  font-weight: 700;
+}
+
+.place-card__descricao {
+  margin: 0;
+  color: #645f8e;
+}
+
+.place-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #7a75a6;
+  font-size: 0.85rem;
+}
+
+.place-card__amenidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.place-card__amenidades span {
+  background: rgba(90, 72, 245, 0.12);
+  color: #5a48f5;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.locais-page__loading,
+.locais-page__empty {
+  margin: 1.5rem 0;
+  padding: 1.6rem 1rem;
+  border-radius: 1.4rem;
+  background: rgba(240, 239, 255, 0.7);
+  color: #6e69a3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-weight: 600;
+}
+
+.locais-page__erro {
+  color: #d14b61;
+  font-weight: 600;
+}

@@ -1,0 +1,43 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Place {
+  id           Int       @id @default(autoincrement())
+  nome         String
+  descricao    String?
+  categoria    String
+  latitude     Float
+  longitude    Float
+  endereco     String?
+  contato      String?
+  amenidades   Json      @default("[]")
+  criadoEm     DateTime  @default(now())
+  atualizadoEm DateTime  @updatedAt
+
+  avaliacoes   Review[]
+
+  @@map("places")
+}
+
+model Review {
+  id           Int       @id @default(autoincrement())
+  nota         Int
+  comentario   String?
+  marcadores   Json      @default("[]")
+  placeId      Int
+  criadoEm     DateTime  @default(now())
+  atualizadoEm DateTime  @updatedAt
+
+  lugar        Place     @relation(fields: [placeId], references: [id], onDelete: Cascade)
+
+  @@map("reviews")
+}
